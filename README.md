@@ -1,9 +1,7 @@
----
-> This is a group project - I am only fully responsible for the frontend layer.
----
-
 
 # Pinterest of Birds
+
+> This is a group project - I am fully responsible for the frontend ONLY
 
 A full-stack web application for discovering and saving bird images, built with React + Vite, Express, Node.js, and AWS services (EC2, DynamoDB, S3, Cognito).
 ---
